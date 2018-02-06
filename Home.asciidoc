@@ -1,1 +1,5 @@
 wiki piki 🗡 
+
+
+
+ruby ./applications/${Division}/${projectName}/main*.rb create --stack-name ${stackName} --region eu-west-1 --parameters "Environment=${Environment};InstanceType=${InstanceType};masterDockerImageTag=${masterDockerImageTag};frontendSyncDockerImageTag=${frontendSyncDockerImageTag};workerDockerImageTag=${workerDockerImageTag};spotPrice=${spotPrice};ImageId=${ImageId}" --profile prod 
